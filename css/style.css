@@ -264,3 +264,9 @@ footer a { text-decoration: underline; }
 #message { text-align: center; color: var(--lime); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; margin: 24px 0; }
 .grid .actions button { padding: 8px 12px; }
+
+/* ===== Welcome notification and site map ===== */
+.toast { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 20; width: max-content; max-width: 90vw; padding: 14px 24px; background: var(--lime); color: var(--black); font-weight: 600; border-left: 8px solid var(--red); text-align: center; }
+.map-card { border: 1px solid #44484c; border-top: 4px solid var(--lime); padding: 20px; }
+.map-card h2 { color: #fff; font-family: "Saira Condensed", Arial, sans-serif; }
+.map-card ul { padding-left: 18px; }

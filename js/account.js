@@ -14,7 +14,7 @@ document.getElementById("login").onsubmit = e => {
   e.preventDefault(); const f = e.target;
   const u = users().find(x => match(x, val(f, "id")));
   if (!u || u.pass !== hash(val(f, "pass"))) return fail("login");
-  say("Login successful. Welcome, " + u.name + "!"); f.reset();
+  location.href = "index.html?welcome=1";
 };
 document.getElementById("register").onsubmit = e => {
   e.preventDefault(); const f = e.target, list = users();

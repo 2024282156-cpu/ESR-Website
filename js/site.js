@@ -53,3 +53,14 @@ function drawLines() {
 }
 addEventListener("load", drawLines);
 addEventListener("resize", drawLines);
+
+// Welcome notification after login
+if (new URLSearchParams(location.search).get("welcome") === "1") {
+  const toast = document.createElement("div");
+  toast.className = "toast";
+  toast.setAttribute("role", "status");
+  toast.textContent = "Congratulations! You're one of us!";
+  document.body.append(toast);
+  setTimeout(() => toast.remove(), 6000);
+  history.replaceState(null, "", location.pathname);
+}
